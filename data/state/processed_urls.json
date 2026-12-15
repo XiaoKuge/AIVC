@@ -1651,6 +1651,10 @@
     "date": "2026-06-16T10:31:17Z",
     "deals_found": 0
   },
+  "https://news.crunchbase.com/venture/vc-startup-funding-predictions-ai-2027/": {
+    "date": "2026-12-15T08:53:42Z",
+    "deals_found": 0
+  },
   "https://news.crunchbase.com/venture/voice-ai-startup-funding-peaks-2026/": {
     "date": "2026-11-19T08:54:53Z",
     "deals_found": 0
@@ -4381,6 +4385,14 @@
   },
   "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/": {
     "date": "2026-12-12T08:56:28Z",
+    "deals_found": 0
+  },
+  "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/": {
+    "date": "2026-12-15T08:53:42Z",
+    "deals_found": 0
+  },
+  "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/": {
+    "date": "2026-12-15T08:53:42Z",
     "deals_found": 0
   },
   "https://techcrunch.com/podcast/an-anthropic-researchers-doomsday-warning-comes-at-a-very-interesting-time/": {
@@ -16653,6 +16665,10 @@
   },
   "https://www.scmp.com/tech/tech-war/article/3376671/chinas-memory-giant-cxmt-bets-domestic-ai-chip-design-us-tightens-curbs": {
     "date": "2026-12-03T09:00:31Z",
+    "deals_found": 0
+  },
+  "https://www.scmp.com/tech/tech-war/article/3378018/huaweis-surge-ascend-ai-chips-fuel-long-term-shift-towards-domestic-suppliers-nomura": {
+    "date": "2026-12-15T08:53:42Z",
     "deals_found": 0
   },
   "https://www.theverge.com/ai-artificial-intelligence/1001838/anthropic-ipo-prospectus-ai-safety-threat": {
